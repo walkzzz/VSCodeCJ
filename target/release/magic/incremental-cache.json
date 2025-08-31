@@ -1,0 +1,478 @@
+{
+  "packageInformation": {
+    "magic": {
+      "rootPackageName": "magic",
+      "fileNameHash": "4249446698165175672",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.examples": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-7843874439786181180",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.config": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-3785341677913688246",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.agent_executor": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-5905432470370538141",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.core": {
+      "rootPackageName": "magic",
+      "fileNameHash": "1008418517698169582",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.log": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-3094930976661629703",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.parser": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-7006134139897274398",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.agent_group": {
+      "rootPackageName": "magic",
+      "fileNameHash": "8815235865808302223",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.memory": {
+      "rootPackageName": "magic",
+      "fileNameHash": "3749011230476430694",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.instrumentor": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-5485955601533877019",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.jsonable": {
+      "rootPackageName": "magic",
+      "fileNameHash": "3269306065994449345",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.prelude": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-2213456501064933548",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-828198968177678314",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.agent": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-9112506881579536649",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.dsl": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-5308937077135165512",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.mcp": {
+      "rootPackageName": "magic",
+      "fileNameHash": "6812975443575387009",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.storage": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-486583899099347154",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.core.message": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-3449376566964450881",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.core.memory": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-1192257063280319679",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.agent_executor.naive": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-3120376590917354319",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.prompt": {
+      "rootPackageName": "magic",
+      "fileNameHash": "5902774240979459015",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.core.agent": {
+      "rootPackageName": "magic",
+      "fileNameHash": "7921114653821501856",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.agent_executor.tool_loop": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-4815910684064520199",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.tokenizer": {
+      "rootPackageName": "magic",
+      "fileNameHash": "6909615327649292297",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.rag": {
+      "rootPackageName": "magic",
+      "fileNameHash": "6718101907235022108",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.agent_executor.react": {
+      "rootPackageName": "magic",
+      "fileNameHash": "6252871021852381091",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.tool": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-2775972364534400060",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.agent_executor.dsl": {
+      "rootPackageName": "magic",
+      "fileNameHash": "4338324774650664024",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.vdb": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-2972019244392860598",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.utils": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-227488992316242465",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "magic.agent_executor.plan_react": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-2445011239932174915",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.agent_executor.common": {
+      "rootPackageName": "magic",
+      "fileNameHash": "8843202521791126974",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.quick_start": {
+      "rootPackageName": "magic",
+      "fileNameHash": "7562304870664223552",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model.llamacpp": {
+      "rootPackageName": "magic",
+      "fileNameHash": "4516290787759912427",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model.dashscope": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-1666903647906356512",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.fun_idea": {
+      "rootPackageName": "magic",
+      "fileNameHash": "6190376285673507279",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.mcp_client": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-1334586632740961393",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.mini_rag": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-4217147659285136209",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.mcp_server": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-4902016370664403354",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.markdown_qa": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-7126489755196058334",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.core.tokenizer": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-7644434803172974334",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.health_monitor": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-3010127708244528318",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.core.tool": {
+      "rootPackageName": "magic",
+      "fileNameHash": "4081666558968554960",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.file_assistant": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-1808618882343471687",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.core.rag": {
+      "rootPackageName": "magic",
+      "fileNameHash": "5207636927477074472",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.core.model": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-1543464618722885761",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.doc_generator": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-6768787399733919892",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.examples.magic_agent": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-8507720485503895973",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.utils.ohos": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-9044208860251202932",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model.siliconflow": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-9103692787914177597",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model.zhipuai": {
+      "rootPackageName": "magic",
+      "fileNameHash": "1817561760247853857",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.rag.splitter": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-7247953541744508159",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.storage.kv": {
+      "rootPackageName": "magic",
+      "fileNameHash": "2340503424267149740",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model.openai": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-2607347662520889925",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.storage.graph": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-611093143360552889",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.model.ollama": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-731332640652421588",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.storage.vdb": {
+      "rootPackageName": "magic",
+      "fileNameHash": "6822118749771487221",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.utils.http": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-6064954174532224558",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "magic.rag.graph": {
+      "rootPackageName": "magic",
+      "fileNameHash": "-2675272771908151547",
+      "timeStamp": 1751682158,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "5012531730404007425",
+  "rootPackageName": "magic"
+}

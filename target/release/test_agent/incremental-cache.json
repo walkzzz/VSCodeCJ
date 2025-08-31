@@ -1,0 +1,14 @@
+{
+  "packageInformation": {
+    "test_agent": {
+      "rootPackageName": "test_agent",
+      "fileNameHash": "5171880097105660989",
+      "timeStamp": 1756628193,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "7703840237162042006",
+  "rootPackageName": "test_agent"
+}
